@@ -1,0 +1,7 @@
+﻿.chroma_collections/
+.chroma_chunking/
+.ipynb_checkpoints/
+__pycache__/
+*.joblib
+utils.py
+.env
